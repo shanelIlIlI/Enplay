@@ -1,18 +1,18 @@
 {
-  "version": "0.5.0-go.9",
+  "version": "0.5.0-go.11",
   "channel": "stable",
-  "released_at": "2026-12-30T19:41:06+08:00",
-  "notes": "1) 封面改为服务端代理缓存直出（解决听友FM等图床客户端直连无图、二次请求命中磁盘缓存秒开）；2) 修复 iOS 浏览器导入明文模块文件变灰选不了；3) 修复登录 Type error 死循环并兼容中文/特殊字符密码；4) 修复明文 JS 导入误报 mismatched '}'（改用 goja 真实语法校验）。",
+  "released_at": "2026-12-30T20:02:33+08:00",
+  "notes": "1) 封面改为服务端代理缓存直出（解决听友FM等图床客户端直连无图、二次请求命中磁盘缓存秒开）；2) 修复 iOS 浏览器导入明文模块文件变灰选不了；3) 修复登录 Type error 死循环并兼容中文/特殊字符密码；4) 修复明文 JS 导入误报 mismatched '}'（改用 goja 真实语法校验）；5) 模块管理增加删除按钮、隐藏无参数模块的「参数 / Cookie」按钮、检测与刷新失败标签可点开查看报错详情；6) 概览页移除重复的「站点扫描」行。",
   "assets": {
     "linux-arm64": {
-      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.9/enplay-linux-arm64.gz",
-      "sha256": "a874f8affecac774366c79f847da86290a57b68f19b0c953e36f13c0d4d76de0",
-      "size": 12905723
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.11/enplay-linux-arm64.gz",
+      "sha256": "6e46ad12a1a1ce44ab449cd93a8d5b75bc2c8f752c6d1bff3177694bab8e246d",
+      "size": 12912914
     },
     "linux-amd64": {
-      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.9/enplay-linux-amd64.gz",
-      "sha256": "c995620f1d8fb8a4536c087cee4130238ebbc1e8ab031973ff08324ad212abcb",
-      "size": 13842167
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.11/enplay-linux-amd64.gz",
+      "sha256": "fa4f7e0c91b350df434aa5f154ccc40caed0545e946177849deb73574a9c6d34",
+      "size": 13847066
     }
   }
 }
