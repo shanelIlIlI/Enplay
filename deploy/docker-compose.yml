@@ -1,0 +1,17 @@
+# Enplay Docker Compose 部署，见仓库 README「Docker 部署」
+services:
+  enplay:
+    build: .
+    image: enplay:latest
+    container_name: enplay
+    restart: unless-stopped
+    ports:
+      - "28097:28097"
+    volumes:
+      - ./data:/data
+    environment:
+      - PORT=28097
+      - DATA_DIR=/data
+      - ENPLAY_WATCHDOG_RESTART=1
+      - ENPLAY_UPDATE_BASE=https://github.com/shanelIlIlI/Enplay/releases/latest/download
+      - TZ=Asia/Shanghai

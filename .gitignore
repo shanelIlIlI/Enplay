@@ -1,0 +1,13 @@
+# 二进制安装包只放 GitHub Release，不要提交进仓库主分支（会让仓库越滚越大）
+releases/
+*.gz
+enplay
+enplay.exe
+
+# 运行数据与本地文件
+data/
+*.db
+*.db-wal
+*.db-shm
+*.log
+.DS_Store
