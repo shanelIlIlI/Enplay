@@ -1,18 +1,18 @@
 {
-  "version": "0.5.0-go.12",
+  "version": "0.5.0-go.14",
   "channel": "stable",
-  "released_at": "2026-12-30T20:19:23+08:00",
-  "notes": "修复在线更新器：1) 自动按本机架构（linux-arm64 / linux-amd64）解析 assets；2) 下载 .gz 包先校验 SHA256 与大小，再安全解压后原子替换；3) 测试通道无 update-beta.json 时友好提示「暂无测试版更新」。",
+  "released_at": "2026-12-30T21:29:00+08:00",
+  "notes": "1) 后台刷新支持安全循环拉页合并（兼容旧整单返回模块、按 id/link 去重、页间节流、单入口超时与失败保留旧缓存），配合 xn·Music 4.3.5 分页后不丢歌；2) 主/附加猫源更换为棕/白小狗图标。",
   "assets": {
     "linux-arm64": {
-      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.12/enplay-linux-arm64.gz",
-      "sha256": "69b28a59932654b7c9fd3cad98ed83324277fab03f74327dd6c014e3c35e9557",
-      "size": 12915991
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.14/enplay-linux-arm64.gz",
+      "sha256": "ef09ae325c5525886dee490eb48f34094df25732578cfa5e23c9ddf95adff6c4",
+      "size": 12932575
     },
     "linux-amd64": {
-      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.12/enplay-linux-amd64.gz",
-      "sha256": "9d715fc35fce5cc914866afadeefcbd218d942bf12ae04a8249a9db7c2375ff8",
-      "size": 13850400
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.14/enplay-linux-amd64.gz",
+      "sha256": "4d9e5dfc7ee233dcf6161349d58dfb71a176d30572f537920061a1c76d8ed736",
+      "size": 13870379
     }
   }
 }

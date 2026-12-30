@@ -14,7 +14,7 @@ Enplay（原 RexEmby）是轻量、低内存的私人影音聚合服务（Go 单
 
 ## 最新版本
 
-- 当前版本：**`0.5.0-go.12`**（`linux/arm64` · `linux/amd64`）
+- 当前版本：**`0.5.0-go.14`**（`linux/arm64` · `linux/amd64`）
 - 下载地址：[Releases](https://github.com/shanelIlIlI/Enplay/releases/latest)
 - 校验：每个 Release 附带 `update.json`，里面有对应安装包的 SHA256 与大小，下载后可自行核对
 
@@ -72,6 +72,12 @@ https://github.com/shanelIlIlI/Enplay/releases/latest/download
 更新器会自动按本机架构（`linux-arm64` / `linux-amd64`）匹配安装包，下载后先校验 SHA256 与大小，再解压原子替换。测试通道暂无 `update-beta.json` 时面板会提示「当前暂无测试版更新」，切回「正式」通道即可。
 
 ## 更新日志
+
+### `0.5.0-go.14`
+- 后台模块刷新新增**安全循环拉页合并**（兼容旧模块整单返回、按 `id/link` 去重、页间 40ms 节流、单入口 90s 超时、失败保留旧缓存不写半截），配合 `xn·Music v4.3.5` 等分页模块时完整不丢歌
+
+### `0.5.0-go.13`
+- 主 / 附加猫源图标更换为棕 / 白小狗 WebP 图标
 
 ### `0.5.0-go.12`
 - 修复在线更新器无法解析双架构 `assets` 的问题（自动按 `linux-arm64` / `linux-amd64` 匹配对应安装包）
