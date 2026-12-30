@@ -1,0 +1,24 @@
+[Unit]
+Description=Enplay Media Aggregator (Go)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/enplay
+ExecStart=%h/enplay/enplay
+Restart=always
+RestartSec=3
+Environment=PORT=28097
+Environment=DATA_DIR=%h/enplay/data
+Environment=ENPLAY_WATCHDOG_RESTART=1
+Environment=ENPLAY_UPDATE_BASE=https://github.com/shanelIlIlI/Enplay/releases/latest/download
+
+# Optional: configure overseas proxy in Panel -> 更多 -> 海外源代理 (recommended),
+# or uncomment below if needed:
+# Environment=HTTP_PROXY=http://127.0.0.1:7890
+# Environment=HTTPS_PROXY=http://127.0.0.1:7890
+# Environment=NO_PROXY=localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,music.163.com,y.qq.com,kugou.com,kuwo.cn,migu.cn,bilibili.com,ximalaya.com
+
+[Install]
+WantedBy=default.target
