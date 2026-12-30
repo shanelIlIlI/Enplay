@@ -1,11 +1,11 @@
 {
   "version": "0.5.0-go.7",
   "channel": "stable",
-  "released_at": "2026-12-30T04:47:00+08:00",
+  "released_at": "2026-12-30T13:43:17+08:00",
   "notes": "按入口实时落盘（失败/空返回保留旧缓存）、后台异步刷新（告别 Load failed）、每模块实时刷新进度徽标、异常站点弹窗一键重试与长报错防重叠修复。",
   "assets": {
     "linux-arm64": {
-      "url": "https://raw.githubusercontent.com/shanelIlIlI/Enplay/main/releases/v0.5.0-go.7/enplay-linux-arm64.gz",
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.7/enplay-linux-arm64.gz",
       "sha256": "db1058280e2ca39e9413a47123b191e45a03754e5e4bd1fffdbd32ec6043ce0f",
       "size": 12906480
     }
