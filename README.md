@@ -14,7 +14,7 @@ Enplay（原 RexEmby）是轻量、低内存的私人影音聚合服务（Go 单
 
 ## 最新版本
 
-- 当前版本：**`0.5.0-go.8`**（`linux/arm64`）
+- 当前版本：**`0.5.0-go.8`**（`linux/arm64` · `linux/amd64`）
 - 下载地址：[Releases](https://github.com/shanelIlIlI/Enplay/releases/latest)
 
 ## 快速部署（飞牛 fnOS / Linux ARM64 · systemd 用户级）
@@ -23,7 +23,10 @@ Enplay（原 RexEmby）是轻量、低内存的私人影音聚合服务（Go 单
 mkdir -p ~/enplay/data && cd ~/enplay
 
 # 1. 下载并解压最新二进制
+# ARM64（树莓派 / ARM 盒子 / 部分飞牛）
 curl -L -o enplay.gz https://github.com/shanelIlIlI/Enplay/releases/latest/download/enplay-linux-arm64.gz
+# AMD64 / x86_64（PC / 群晖 / 大多数飞牛 / 绿联）
+# curl -L -o enplay.gz https://github.com/shanelIlIlI/Enplay/releases/latest/download/enplay-linux-amd64.gz
 gunzip -c enplay.gz > enplay && chmod +x enplay && rm -f enplay.gz
 
 # 2. 安装开机自启服务

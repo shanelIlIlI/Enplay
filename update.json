@@ -2,12 +2,17 @@
   "version": "0.5.0-go.8",
   "channel": "stable",
   "released_at": "2026-12-30T15:01:00+08:00",
-  "notes": "客户端可见品牌名统一改为 Enplay：Emby ServerName/ProductName、Subsonic type、封面图水印 ENPLAY、提示文案与歌单导出文件名（保留内部 ServerId/DB/Token 兼容）。",
+  "notes": "客户端可见品牌名统一改为 Enplay：Emby ServerName/ProductName、Subsonic type、封面图水印 ENPLAY、提示文案与歌单导出文件名（保留内部 ServerId/DB/Token 兼容）。已同时提供 linux-arm64 与 linux-amd64 原生包。",
   "assets": {
     "linux-arm64": {
       "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.8/enplay-linux-arm64.gz",
       "sha256": "19a2d907efc220390fdfea130ff3513bedb5c09c18a4ffbc70cdaa27af64fc9b",
       "size": 12906584
+    },
+    "linux-amd64": {
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.8/enplay-linux-amd64.gz",
+      "sha256": "b47d71209dd5600a89e9b2dbd123a59ccc7b454729720a19550bb7571efe79ef",
+      "size": 13840740
     }
   }
 }
