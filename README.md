@@ -39,7 +39,7 @@ systemctl --user enable --now enplay.service
 curl -s http://127.0.0.1:28097/healthz
 ```
 
-启动后浏览器打开 `http://<NAS-IP>:28097/panel` 即可进入管理面板（**首次登录后请立即修改面板密码**）。
+启动后浏览器打开 `http://<NAS-IP>:28097/panel` 即可进入管理面板（默认密码：**`admin`**，**首次登录后请立即修改面板密码**）。
 
 ## 在线更新源
 
