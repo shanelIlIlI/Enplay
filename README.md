@@ -14,7 +14,7 @@ Enplay（原 RexEmby）是轻量、低内存的私人影音聚合服务（Go 单
 
 ## 最新版本
 
-- 当前版本：**`0.5.0-go.8`**（`linux/arm64` · `linux/amd64`）
+- 当前版本：**`0.5.0-go.9`**（`linux/arm64` · `linux/amd64`）
 - 下载地址：[Releases](https://github.com/shanelIlIlI/Enplay/releases/latest)
 
 ## 快速部署（飞牛 fnOS / Linux ARM64 · systemd 用户级）
@@ -51,7 +51,7 @@ https://github.com/shanelIlIlI/Enplay/releases/latest/download
 
 ## 更新日志
 
-### `0.5.0-go.8`
+### `0.5.0-go.9`
 - 修复：模块刷新改为 **按入口实时落盘**（失败或返回空数据保留旧缓存，不再清空整库）
 - 修复：`POST /api/panel/modules/refresh` 改为后台异步启动，消除 iOS / Alook 长连接 `Load failed`
 - 新增：模块行旁实时显示刷新进度徽标（`刷新中 done/total` / `已刷完 N 条` / `完成 · 失败 n`）

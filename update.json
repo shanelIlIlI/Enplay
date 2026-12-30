@@ -1,18 +1,18 @@
 {
-  "version": "0.5.0-go.8",
+  "version": "0.5.0-go.9",
   "channel": "stable",
-  "released_at": "2026-12-30T15:01:00+08:00",
-  "notes": "客户端可见品牌名统一改为 Enplay：Emby ServerName/ProductName、Subsonic type、封面图水印 ENPLAY、提示文案与歌单导出文件名（保留内部 ServerId/DB/Token 兼容）。已同时提供 linux-arm64 与 linux-amd64 原生包。",
+  "released_at": "2026-12-30T19:41:06+08:00",
+  "notes": "1) 封面改为服务端代理缓存直出（解决听友FM等图床客户端直连无图、二次请求命中磁盘缓存秒开）；2) 修复 iOS 浏览器导入明文模块文件变灰选不了；3) 修复登录 Type error 死循环并兼容中文/特殊字符密码；4) 修复明文 JS 导入误报 mismatched '}'（改用 goja 真实语法校验）。",
   "assets": {
     "linux-arm64": {
-      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.8/enplay-linux-arm64.gz",
-      "sha256": "19a2d907efc220390fdfea130ff3513bedb5c09c18a4ffbc70cdaa27af64fc9b",
-      "size": 12906584
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.9/enplay-linux-arm64.gz",
+      "sha256": "a874f8affecac774366c79f847da86290a57b68f19b0c953e36f13c0d4d76de0",
+      "size": 12905723
     },
     "linux-amd64": {
-      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.8/enplay-linux-amd64.gz",
-      "sha256": "b47d71209dd5600a89e9b2dbd123a59ccc7b454729720a19550bb7571efe79ef",
-      "size": 13840740
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.9/enplay-linux-amd64.gz",
+      "sha256": "c995620f1d8fb8a4536c087cee4130238ebbc1e8ab031973ff08324ad212abcb",
+      "size": 13842167
     }
   }
 }
