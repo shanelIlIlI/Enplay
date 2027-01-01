@@ -14,7 +14,7 @@ Enplay（原 RexEmby）是轻量、低内存的私人影音聚合服务（Go 单
 
 ## 最新版本
 
-- 当前版本：**`0.5.0-go.32`**（`linux/arm64` · `linux/amd64`）
+- 当前版本：**`0.5.0-go.34`**（`linux/arm64` · `linux/amd64`）
 - 下载地址：[Releases](https://github.com/shanelIlIlI/Enplay/releases/latest)
 - 校验：每个 Release 附带 `update.json`，里面有对应安装包的 SHA256 与大小，下载后可自行核对
 
@@ -72,6 +72,14 @@ https://github.com/shanelIlIlI/Enplay/releases/latest/download
 更新器会自动按本机架构（`linux-arm64` / `linux-amd64`）匹配安装包，下载后先校验 SHA256 与大小，再解压原子替换。测试通道暂无 `update-beta.json` 时面板会提示「当前暂无测试版更新」，切回「正式」通道即可。
 
 ## 更新日志
+
+### `0.5.0-go.34`
+- 猫源引导壳解壳失败不再一律误报「下载的文件不是猫源整包」：逐个候选 `.txt` / `.json` 配置地址收集真实原因并透传（拉取引导配置失败含 URL / HTTP 状态、JSON 解析失败、缺少 `url` / `md5`、下载真包失败、真包 MD5 不一致（实际 ≠ 预期）、真包缺少 CatPawOpen / CatVodSpider 标记），日志同步可见
+- 普通非整包 JS 仍保留原提示「下载的文件不是猫源整包（缺少 CatPawOpen / CatVodSpider 标记）」
+
+### `0.5.0-go.33`
+- 主 / 附加猫源的站源排序、搜索范围与 Emby 屏蔽各自独立（附加猫源独立存储，主猫源沿用原配置零迁移）
+- 原「服务 → Emby 详情」里的站源与搜索设置搬进「媒体库」页对应猫源卡片，展开即可看到「主猫源 · 站源与搜索」/「附加猫源 · 站源与搜索」
 
 ### `0.5.0-go.32`
 - 聚合搜索提速与去重：结果缓存、同词单飞、并发提升、3.5s 软截止先出结果；同片同年跨站合并为一张卡片，强匹配时剔除弱匹配

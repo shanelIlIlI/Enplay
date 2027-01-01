@@ -1,18 +1,18 @@
 {
-  "version": "0.5.0-go.32",
+  "version": "0.5.0-go.34",
   "channel": "stable",
-  "released_at": "2027-01-01T20:40:00+08:00",
-  "notes": "搜索提速与去重（缓存/单飞/并发、同名合并、站名前缀、跨猫源条目可打开）；封面直连优先代理兜底；整包引导壳识别与启动报错可读；TMDB 域名分离与回退；更新镜像；CMS 站源与跨站播放资源聚合；追剧日历/NextUp/统计放映时钟；播放失败自动换线；重启跳过新鲜模块与 SQLite 读写分池。",
+  "released_at": "2027-01-01T21:59:41+08:00",
+  "notes": "引导壳解壳失败透传真实原因（拉取配置 / JSON 解析 / 缺少 url 或 md5 / 下载真包 / MD5 不一致 / 缺标记，不再一律误报「不是猫源整包」，普通非整包 JS 保持原提示）；主 / 附加猫源的站源排序、搜索范围与 Emby 屏蔽各自独立，设置搬进媒体库对应猫源卡片。",
   "assets": {
     "linux-arm64": {
-      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.32/enplay-linux-arm64.gz",
-      "sha256": "10f8e7b4518a8043cdcd0874b8300fa779f07c2219fe71ea39fdbb8b02d5ff50",
-      "size": 13173387
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.34/enplay-linux-arm64.gz",
+      "sha256": "f36e2a0ea3a5fadb4cb48288b0622a5d77cccfcde683ff5ff7db915ad6ddbc96",
+      "size": 13174847
     },
     "linux-amd64": {
-      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.32/enplay-linux-amd64.gz",
-      "sha256": "0d2f24e8e5f9a15ae3d0dfcafe7603cc47dd408f43e0f6a34ecb14d34bf57565",
-      "size": 14134436
+      "url": "https://github.com/shanelIlIlI/Enplay/releases/download/v0.5.0-go.34/enplay-linux-amd64.gz",
+      "sha256": "43d86ee82274630e39aeb983cb74d41593c3cf44d8d2c0b349cb95b7b313a1bf",
+      "size": 14139089
     }
   }
 }
